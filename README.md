@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Vũ Gia Linh
+- Mã học viên: 2A202603677
+- Lớp: Track 1
+- Sản phẩm AI: P-135 AIP-01 AI Agent Gateway: một Gateway API tương thích OpenAI, tự chọn model theo độ khó của tác vụ (model=auto), fallback khi lỗi và che PII, cho AI Engineer và Platform Admin của doanh nghiệp.
 
 | Nhiệm vụ | File |
 |---|---|
