@@ -9,5 +9,6 @@ Ghi rõ việc AI làm, bạn hoặc nhóm làm, và đã kiểm lại thế nà
 | Mức tự động và chi phí (NV3) | Claude soạn 4 mức, cổng và số đầu vào mục B | Cần xác nhận hạ tầng 10 đ, 1 phút duyệt, 80.000 đ mỗi giờ và tỷ giá 26.000 đ mỗi USD, vốn là ước lượng | Chi phí mô hình và giá trị mỗi việc suy ra từ số của policy_v23; script cảnh báo biên lỗ ở Mức 0 và 1 và kết luận đã ghi đúng điều đó thay vì chỉnh số cho đẹp |
 | Lộ trình, rà soát, khám nghiệm trước (NV4) | Claude soạn bảng ba tầng, điều kiện dừng và lịch rà soát | Cần chốt ngày bắt đầu 10/12/2026 và người đóng các vai trò | Các ngày 30/60/90 tính từ 10/12/2026; điều kiện dừng dùng đúng ngưỡng G-Core của PRD |
 | Slide và trả lời hai câu hỏi (NV5) | Claude viết 5 ô, dựng slide HTML và xuất PDF bằng Edge | Cần đọc lại và nói bằng lời của mình | Đếm chữ từng ô (≤ 59); số khớp file 1 đến 4 |
+| Viết lại các đoạn lập luận | Claude hỏi tôi 4 câu trắc nghiệm rồi viết lại 3 đoạn theo lựa chọn của tôi (lý do hạng 1, kết luận bảng C, lo nhất ở khám nghiệm trước) | Tôi chọn hướng: tiết kiệm chi phí cho mọi app, công cụ nội bộ nên chấp nhận biên thấp, giữ model mạnh cố định nếu sai, lo nhất là nhà cung cấp đổi model hoặc giá | Lựa chọn là của tôi nhưng câu chữ vẫn do Claude viết; tôi sẽ tự đọc lại |
 
 Lưu ý: bài này do AI soạn gần như toàn bộ theo yêu cầu điền bài; tôi chưa sửa tay nên cần tự đọc lại trước khi nộp.

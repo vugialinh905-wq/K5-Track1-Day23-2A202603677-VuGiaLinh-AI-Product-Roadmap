@@ -36,4 +36,4 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 | 9 | | | | | | | | | | | |
 | 10 | | | | | | | | | | | |
 
-- Vì sao việc hạng 1 đứng đầu: Việc 1 chạm mọi app (độ phủ 5) với tác động lớn nhất lên chi phí, và đã có số đo thật nên tự tin 0,8. Điểm bị kéo xuống ở hệ số sẵn sàng đánh giá (0,7) vì bộ held-out mới 116 ca tự chấm; vì thế việc 2 đứng ngay sau và là điều kiện của cổng.
+- Vì sao việc hạng 1 đứng đầu: Tôi chọn việc này vì nó tiết kiệm chi phí cho mọi app: Fixed-Luna chỉ tốn 3,8% phí so với model mạnh và đã có số đo thật trên held-out. Điểm bị trừ ở sẵn sàng đánh giá (0,7) vì bộ held-out mới có 116 ca, nên việc 2 đứng ngay sau và là điều kiện của cổng.

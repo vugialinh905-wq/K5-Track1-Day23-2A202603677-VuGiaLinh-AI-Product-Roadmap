@@ -37,4 +37,4 @@ Ghi số, đơn vị đồng (hoặc đổi tất cả sang cùng một đơn v�
 | Mức 2 | 2% | 77 | 9% |
 | Mức 3 | 0,5% | 57 | 33% |
 
-- Kết luận từ bảng C: Biên chỉ dương từ Mức 2 (9%) và lên 33% ở Mức 3; Mức 0 và Mức 1 lỗ (−1547% và −118%) vì người duyệt tốn nhiều hơn phần phí model mạnh được tránh. Không mức nào đạt 60%, vì tôi chỉ tính giá trị mỗi việc bằng phí model mạnh được tránh (84 đ), một con số rất nhỏ; sản phẩm là công cụ nội bộ nên chấp nhận biên thấp, còn giá trị tích hợp một lần, giám sát và che PII chưa được đo (việc 5, tầng Bây giờ). Vậy Mức 0 và Mức 1 phải ngắn, đích là Mức 2; kết luận này nhạy với giả định 80.000 đ mỗi giờ và 1 phút mỗi lần duyệt.
+- Kết luận từ bảng C: Sản phẩm này là công cụ nội bộ, không bán, nên tôi chấp nhận biên thấp: không mức nào đạt 60%, biên chỉ dương từ Mức 2 (9%) và lên 33% ở Mức 3. Mức 0 và Mức 1 lỗ (−1547% và −118%) vì giờ người duyệt đắt hơn phần phí model mạnh được tránh (84 đ), nên hai mức này chỉ là giai đoạn ngắn và đích là Mức 2. Giá trị thật của Gateway (tích hợp một lần, giám sát, che PII) chưa được đo, và kết luận nhạy với giả định 80.000 đ mỗi giờ và 1 phút duyệt.

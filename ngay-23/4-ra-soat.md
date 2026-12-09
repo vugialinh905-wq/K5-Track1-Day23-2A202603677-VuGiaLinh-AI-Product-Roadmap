@@ -24,4 +24,4 @@ Giả định 12 tháng sau dự án đã thất bại. Mỗi người tự vi�
 |---|---|---|---|
 | 1 | Chất lượng giảm mà không ai phát hiện: bộ held-out nhỏ, khoảng tin cậy rộng, và judge rubric chưa đáng tin (κ Cohen 0,49) nên chọn nhầm model rẻ | Việc tầng Bây giờ | Việc 2 ở dòng 1 và cổng ở dòng 5 tầng Bây giờ, rà soát ngày 60 |
 | 2 | Rò dữ liệu cá nhân ra provider ngoài qua một đường gọi bị bỏ sót (classifier, fallback hoặc eval live) | Điều kiện dừng | Dòng 8 tầng Bây giờ (1 ca rò PII thì không lên Mức 1) và việc 4 |
-| 3 | Nhà cung cấp đổi model, revision hoặc giá, hoặc quota chặn (đã gặp 429 và đổi revision ba model làm bằng chứng cũ hết hiệu lực) | Rủi ro theo dõi | Hai dòng rà soát theo sự kiện: có mô hình mới và giá thay đổi |
+| 3 | Điều tôi lo nhất: nhà cung cấp đổi model, revision hoặc giá, hoặc quota chặn (đã gặp 429 và đổi revision ba model làm bằng chứng cũ hết hiệu lực) | Rủi ro theo dõi | Hai dòng rà soát theo sự kiện: có mô hình mới và giá thay đổi |
